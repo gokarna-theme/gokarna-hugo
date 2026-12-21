@@ -23,7 +23,7 @@
 [searchOneResult]
   other = 'Найдено: 1'
 [searchTopResults]
-  other = 'Показано {shown} из {count}'
+  other = 'Лучшие результаты: {shown} из {count}'
 [searchNoResults]
   other = 'Ничего не найдено'
 [searchUnavailable]

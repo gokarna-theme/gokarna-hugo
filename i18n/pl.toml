@@ -27,7 +27,7 @@
 [searchOneResult]
   other = 'Wyniki: 1'
 [searchTopResults]
-  other = 'Najlepsze wyniki: {shown} z {count}'
+  other = 'Najtrafniejsze wyniki: {shown} z {count}'
 [searchNoResults]
   other = 'Brak wyników'
 [searchUnavailable]

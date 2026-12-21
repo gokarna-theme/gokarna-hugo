@@ -27,8 +27,8 @@
 [searchOneResult]
   other = '1 Ergebnis'
 [searchTopResults]
-  other = 'Top {shown} von {count} Ergebnissen'
+  other = 'Beste Ergebnisse: {shown} von {count}'
 [searchNoResults]
   other = 'Keine Ergebnisse'
 [searchUnavailable]
-  other = 'Die Suche ist gerade nicht verfügbar.'
+  other = 'Die Suche ist derzeit nicht verfügbar.'

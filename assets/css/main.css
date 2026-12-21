@@ -768,6 +768,12 @@ table td {
   }
 }
 
+@media only screen and (max-width: 359px) {
+  .search-input {
+    font-size: 1.4em;
+  }
+}
+
 @media only screen and (min-width: 820px) {
   .nav-hamburger-list {
     visibility: hidden !important;
