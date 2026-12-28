@@ -13,7 +13,7 @@ features = ["Blog", "Responsive", "Minimal", "Clean", "Simple", "SEO", "Bootstra
 
 authors = [
   {name = "Yash Mehrotra", homepage = "https://yashmehrotra.com"},
-  {name = "Avijit Gupta", homepage = "https://526avijitgupta.github.io"}
+  {name = "Avijit Gupta", homepage = "https://avijitgupta.com"}
 ]
 
 min_version = "0.158.0"
