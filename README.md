@@ -5,7 +5,7 @@ Gokarna is an opinionated theme with a focus on minimalism and simplicity.
 ### Authors:
 
 - [Yash Mehrotra](https://yashmehrotra.com)
-- [Avijit Gupta](https://twitter.com/526avijit)
+- [Avijit Gupta](https://avijitgupta.com)
 
 #### Major Contributors
 - [James Davidson](https://jamesdavidson.xyz)
