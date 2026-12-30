@@ -16,3 +16,19 @@
     other = 'Tags'
 [Posts]
     other = 'Einträge'
+[search]
+  other = 'Suche'
+[closeSearch]
+  other = 'Suche schließen'
+[searchPlaceholder]
+  other = 'Einträge durchsuchen'
+[searchResults]
+  other = '{count} Ergebnisse'
+[searchOneResult]
+  other = '1 Ergebnis'
+[searchTopResults]
+  other = 'Beste Ergebnisse: {shown} von {count}'
+[searchNoResults]
+  other = 'Keine Ergebnisse'
+[searchUnavailable]
+  other = 'Die Suche ist derzeit nicht verfügbar.'

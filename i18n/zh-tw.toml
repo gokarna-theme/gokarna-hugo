@@ -16,3 +16,19 @@
   other = '標籤'
 [Posts]
     other = '文章'
+[search]
+  other = '搜尋'
+[closeSearch]
+  other = '關閉搜尋'
+[searchPlaceholder]
+  other = '搜尋文章'
+[searchResults]
+  other = '{count} 筆結果'
+[searchOneResult]
+  other = '1 筆結果'
+[searchTopResults]
+  other = '顯示前 {shown} 筆，共 {count} 筆結果'
+[searchNoResults]
+  other = '找不到結果'
+[searchUnavailable]
+  other = '目前無法使用搜尋功能。'

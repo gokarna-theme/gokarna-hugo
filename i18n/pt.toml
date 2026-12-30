@@ -16,3 +16,19 @@
   other = 'Marcadores'
 [Posts]
     other = 'Postagens'
+[search]
+  other = 'Pesquisar'
+[closeSearch]
+  other = 'Fechar pesquisa'
+[searchPlaceholder]
+  other = 'Pesquisar postagens'
+[searchResults]
+  other = '{count} resultados'
+[searchOneResult]
+  other = '1 resultado'
+[searchTopResults]
+  other = 'Resultados mais relevantes: {shown} de {count}'
+[searchNoResults]
+  other = 'Nenhum resultado'
+[searchUnavailable]
+  other = 'A pesquisa não está disponível no momento.'
